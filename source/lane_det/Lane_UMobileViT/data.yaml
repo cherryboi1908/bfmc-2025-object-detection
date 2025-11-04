@@ -1,0 +1,13 @@
+train: ./data/train/images
+val: ./data/valid/images
+test: ./data/test/images
+
+nc: 3
+names: ['dash_line', 'lane', 'line']
+
+roboflow:
+  workspace: ple1908
+  project: lane_det-xhsm2
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/ple1908/lane_det-xhsm2/dataset/1

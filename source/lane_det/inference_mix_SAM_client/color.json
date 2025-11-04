@@ -1,0 +1,3777 @@
+{
+    "tools": [
+     {
+      "schemaNodeId": "clylpwr9n0bz30700bzql9mp9",
+      "featureSchemaId": "clyoei36j078h07yhh4bp4mbj",
+      "tool": "polygon",
+      "name": "Pulp Chamber and Canals",
+      "color": "#ff0000",
+      "label": "pulp_chamber_and_canals",
+      "archived": false,
+      "classifications": [
+       {
+        "schemaNodeId": "clylpwr9n0bz20700f9qjdth4",
+        "featureSchemaId": "clylpwr9m0bw30700hp3b11xg",
+        "type": "radio",
+        "name": "tooth_number",
+        "instructions": "Tooth Number",
+        "required": false,
+        "archived": false,
+        "options": [
+         {
+          "schemaNodeId": "clylpwr9m0bw507003cfgc3kt",
+          "featureSchemaId": "clylpwr9m0bw407002c1q3avb",
+          "value": "11",
+          "label": "11",
+          "position": 0,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9m0bw7070036v40kxd",
+          "featureSchemaId": "clylpwr9m0bw607003puc33i6",
+          "value": "12",
+          "label": "12",
+          "position": 1,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9m0bw907004bgjeplq",
+          "featureSchemaId": "clylpwr9m0bw807001svt45lk",
+          "value": "13",
+          "label": "13",
+          "position": 2,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9m0bwb07002sve2gnj",
+          "featureSchemaId": "clylpwr9m0bwa0700h55eesrm",
+          "value": "14",
+          "label": "14",
+          "position": 3,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9m0bwd07005v01ewnz",
+          "featureSchemaId": "clylpwr9m0bwc0700hzomaz2y",
+          "value": "15",
+          "label": "15",
+          "position": 4,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9m0bwf0700f1kp7b3h",
+          "featureSchemaId": "clylpwr9m0bwe07004l2e3q8s",
+          "value": "16",
+          "label": "16",
+          "position": 5,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9m0bwh07007x3t7z09",
+          "featureSchemaId": "clylpwr9m0bwg07001pg8cmbw",
+          "value": "17",
+          "label": "17",
+          "position": 6,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9m0bwj07006c8afeu2",
+          "featureSchemaId": "clylpwr9m0bwi0700h6zed0k2",
+          "value": "18",
+          "label": "18",
+          "position": 7,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9m0bwl070016yg7lua",
+          "featureSchemaId": "clylpwr9m0bwk070053am58pt",
+          "value": "21",
+          "label": "21",
+          "position": 8,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9m0bwn0700ay35et5w",
+          "featureSchemaId": "clylpwr9m0bwm0700hovbbcyy",
+          "value": "22",
+          "label": "22",
+          "position": 9,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9m0bwp0700amx54eln",
+          "featureSchemaId": "clylpwr9m0bwo0700dp47h58f",
+          "value": "23",
+          "label": "23",
+          "position": 10,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9m0bwr07001sxk41j3",
+          "featureSchemaId": "clylpwr9m0bwq07005oz12rsr",
+          "value": "24",
+          "label": "24",
+          "position": 11,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9m0bwt07006ngqdrkg",
+          "featureSchemaId": "clylpwr9m0bws0700hd7h3gp6",
+          "value": "25",
+          "label": "25",
+          "position": 12,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9m0bwv0700cabacrft",
+          "featureSchemaId": "clylpwr9m0bwu07006v908hrn",
+          "value": "26",
+          "label": "26",
+          "position": 13,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9m0bwx07003fmwavxt",
+          "featureSchemaId": "clylpwr9m0bww07005fvwa3c9",
+          "value": "27",
+          "label": "27",
+          "position": 14,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9m0bwz0700hlx76ta9",
+          "featureSchemaId": "clylpwr9m0bwy07005as86nep",
+          "value": "28",
+          "label": "28",
+          "position": 15,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9m0bx10700emyofqla",
+          "featureSchemaId": "clylpwr9m0bx007007623764n",
+          "value": "31",
+          "label": "31",
+          "position": 16,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9m0bx30700e8p02zfo",
+          "featureSchemaId": "clylpwr9m0bx20700gz1hfqes",
+          "value": "32",
+          "label": "32",
+          "position": 17,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9m0bx5070027fk4hoi",
+          "featureSchemaId": "clylpwr9m0bx407002o5obeda",
+          "value": "33",
+          "label": "33",
+          "position": 18,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9m0bx70700cowqhmbj",
+          "featureSchemaId": "clylpwr9m0bx60700d8xo9vj3",
+          "value": "34",
+          "label": "34",
+          "position": 19,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9m0bx90700bibwgko1",
+          "featureSchemaId": "clylpwr9m0bx80700c1nu9rij",
+          "value": "35",
+          "label": "35",
+          "position": 20,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9n0bxb0700gooe03cb",
+          "featureSchemaId": "clylpwr9m0bxa0700fc06257p",
+          "value": "36",
+          "label": "36",
+          "position": 21,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9n0bxd07003q2idvso",
+          "featureSchemaId": "clylpwr9n0bxc0700h5nc1m1y",
+          "value": "37",
+          "label": "37",
+          "position": 22,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9n0bxf07004g216ied",
+          "featureSchemaId": "clylpwr9n0bxe0700akil1tok",
+          "value": "38",
+          "label": "38",
+          "position": 23,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9n0bxh0700ft1ycs5i",
+          "featureSchemaId": "clylpwr9n0bxg07008gu7enpt",
+          "value": "41",
+          "label": "41",
+          "position": 24,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9n0bxj0700hnbwg49c",
+          "featureSchemaId": "clylpwr9n0bxi0700a0oa2tu7",
+          "value": "42",
+          "label": "42",
+          "position": 25,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9n0bxl0700fdjbbbvu",
+          "featureSchemaId": "clylpwr9n0bxk0700ec4kf70u",
+          "value": "43",
+          "label": "43",
+          "position": 26,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9n0bxn07007z8gfdbv",
+          "featureSchemaId": "clylpwr9n0bxm07005h70az02",
+          "value": "44",
+          "label": "44",
+          "position": 27,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9n0bxp07007tvadsp1",
+          "featureSchemaId": "clylpwr9n0bxo07009hip2goo",
+          "value": "45",
+          "label": "45",
+          "position": 28,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9n0bxr070039jogzo6",
+          "featureSchemaId": "clylpwr9n0bxq0700axbid7p3",
+          "value": "46",
+          "label": "46",
+          "position": 29,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9n0bxt0700b06yc6b2",
+          "featureSchemaId": "clylpwr9n0bxs070073x4fjua",
+          "value": "47",
+          "label": "47",
+          "position": 30,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9n0bxv0700d7vd66ba",
+          "featureSchemaId": "clylpwr9n0bxu0700hgl63p5m",
+          "value": "48",
+          "label": "48",
+          "position": 31,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9n0bxx0700f3kpa17c",
+          "featureSchemaId": "clylpwr9n0bxw07001gcpekzz",
+          "value": "51",
+          "label": "51",
+          "position": 32,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9n0bxz07008tcfb193",
+          "featureSchemaId": "clylpwr9n0bxy07005w8ha704",
+          "value": "52",
+          "label": "52",
+          "position": 33,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9n0by107008hdu0564",
+          "featureSchemaId": "clylpwr9n0by00700fh941518",
+          "value": "53",
+          "label": "53",
+          "position": 34,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9n0by30700dh354nij",
+          "featureSchemaId": "clylpwr9n0by20700h9kn94ss",
+          "value": "54",
+          "label": "54",
+          "position": 35,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9n0by5070014az9rui",
+          "featureSchemaId": "clylpwr9n0by407002soj92h7",
+          "value": "55",
+          "label": "55",
+          "position": 36,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9n0by70700gd9s6imn",
+          "featureSchemaId": "clylpwr9n0by6070039vnebki",
+          "value": "61",
+          "label": "61",
+          "position": 37,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9n0by90700h3m25jtl",
+          "featureSchemaId": "clylpwr9n0by80700cka20jyc",
+          "value": "62",
+          "label": "62",
+          "position": 38,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9n0byb0700de2abklp",
+          "featureSchemaId": "clylpwr9n0bya07001fnz4pw8",
+          "value": "63",
+          "label": "63",
+          "position": 39,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9n0byd070010lzgw5j",
+          "featureSchemaId": "clylpwr9n0byc07009eqy5sk7",
+          "value": "64",
+          "label": "64",
+          "position": 40,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9n0byf07009utm5zrj",
+          "featureSchemaId": "clylpwr9n0bye07006vrpe9pm",
+          "value": "65",
+          "label": "65",
+          "position": 41,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9n0byh0700f2ipfvwn",
+          "featureSchemaId": "clylpwr9n0byg07008a5dfjja",
+          "value": "71",
+          "label": "71",
+          "position": 42,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9n0byj07005lk9hy0f",
+          "featureSchemaId": "clylpwr9n0byi070082bh9ixk",
+          "value": "72",
+          "label": "72",
+          "position": 43,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9n0byl07001j2t15ih",
+          "featureSchemaId": "clylpwr9n0byk0700dk7f8hum",
+          "value": "73",
+          "label": "73",
+          "position": 44,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9n0byn07007ot3cvh1",
+          "featureSchemaId": "clylpwr9n0bym0700d25oconf",
+          "value": "74",
+          "label": "74",
+          "position": 45,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9n0byp07000bjpazfk",
+          "featureSchemaId": "clylpwr9n0byo07009ff0c3nq",
+          "value": "75",
+          "label": "75",
+          "position": 46,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9n0byr07002etnb51e",
+          "featureSchemaId": "clylpwr9n0byq0700gag48964",
+          "value": "81",
+          "label": "81",
+          "position": 47,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9n0byt0700cepdbbf9",
+          "featureSchemaId": "clylpwr9n0bys0700a7frdgcy",
+          "value": "82",
+          "label": "82",
+          "position": 48,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9n0byv07002103b2ep",
+          "featureSchemaId": "clylpwr9n0byu070073v720zk",
+          "value": "83",
+          "label": "83",
+          "position": 49,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9n0byx07000c3beuld",
+          "featureSchemaId": "clylpwr9n0byw07002yeifr2w",
+          "value": "84",
+          "label": "84",
+          "position": 50,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9n0byz0700b2zv5zah",
+          "featureSchemaId": "clylpwr9n0byy07002jq65zt7",
+          "value": "85",
+          "label": "85",
+          "position": 51,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9n0bz107004wpr8pjq",
+          "featureSchemaId": "clylpwr9n0bz00700bazi8fj2",
+          "value": "supernumery",
+          "label": "Supernumery",
+          "position": 52,
+          "options": []
+         }
+        ],
+        "position": 0
+       }
+      ],
+      "required": false,
+      "definition": {
+       "title": "Pulp Chamber and Canals",
+       "value": "pulp_chamber_and_canals",
+       "color": "#ff0000"
+      }
+     },
+     {
+      "schemaNodeId": "clylohhxy06mc070a1wotdoqy",
+      "featureSchemaId": "clyoei36o07a007yhg70id2t2",
+      "tool": "polygon",
+      "name": "Enamel",
+      "color": "#800080",
+      "label": "enamel",
+      "archived": false,
+      "classifications": [
+       {
+        "schemaNodeId": "clylpwra90cec0700fo6tc03d",
+        "featureSchemaId": "clylpwra80cbd070058wyd72l",
+        "type": "radio",
+        "name": "tooth_number",
+        "instructions": "Tooth Number",
+        "required": true,
+        "archived": false,
+        "options": [
+         {
+          "schemaNodeId": "clylpwra80cbf0700aut90tht",
+          "featureSchemaId": "clylpwra80cbe07009cl00zbz",
+          "value": "11",
+          "label": "11",
+          "position": 0,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra80cbh0700cx06abtt",
+          "featureSchemaId": "clylpwra80cbg0700blf785rj",
+          "value": "12",
+          "label": "12",
+          "position": 1,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra80cbj07007ievet11",
+          "featureSchemaId": "clylpwra80cbi0700eqprbrmw",
+          "value": "13",
+          "label": "13",
+          "position": 2,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra80cbl0700fkusgb0v",
+          "featureSchemaId": "clylpwra80cbk0700b4sc69tf",
+          "value": "14",
+          "label": "14",
+          "position": 3,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra80cbn0700ausedu1h",
+          "featureSchemaId": "clylpwra80cbm0700d2mh9uzj",
+          "value": "15",
+          "label": "15",
+          "position": 4,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra80cbp07006n1ofsfp",
+          "featureSchemaId": "clylpwra80cbo07008s4ubyq6",
+          "value": "16",
+          "label": "16",
+          "position": 5,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra80cbr07005k8b0taf",
+          "featureSchemaId": "clylpwra80cbq0700ffr1epp4",
+          "value": "17",
+          "label": "17",
+          "position": 6,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra80cbt07007syj6764",
+          "featureSchemaId": "clylpwra80cbs0700hgab244a",
+          "value": "18",
+          "label": "18",
+          "position": 7,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra80cbv0700b2ayaa2k",
+          "featureSchemaId": "clylpwra80cbu0700644ycgt0",
+          "value": "21",
+          "label": "21",
+          "position": 8,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra80cbx07007a1hdmxk",
+          "featureSchemaId": "clylpwra80cbw0700f3eo2e33",
+          "value": "22",
+          "label": "22",
+          "position": 9,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra80cbz0700hy521pwv",
+          "featureSchemaId": "clylpwra80cby0700guwuaglb",
+          "value": "23",
+          "label": "23",
+          "position": 10,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra80cc10700gplx5p02",
+          "featureSchemaId": "clylpwra80cc00700bjvlel5f",
+          "value": "24",
+          "label": "24",
+          "position": 11,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra80cc307006a5ieib9",
+          "featureSchemaId": "clylpwra80cc20700bhd47ewn",
+          "value": "25",
+          "label": "25",
+          "position": 12,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra80cc50700230y42tu",
+          "featureSchemaId": "clylpwra80cc407005k9a0vym",
+          "value": "26",
+          "label": "26",
+          "position": 13,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra80cc707005b6serhn",
+          "featureSchemaId": "clylpwra80cc60700dd8w8c1v",
+          "value": "27",
+          "label": "27",
+          "position": 14,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra80cc907001jwgh0a8",
+          "featureSchemaId": "clylpwra80cc807004x9k3ztt",
+          "value": "28",
+          "label": "28",
+          "position": 15,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra80ccb07004nh47qwd",
+          "featureSchemaId": "clylpwra80cca0700f675evgw",
+          "value": "31",
+          "label": "31",
+          "position": 16,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra80ccd0700gwf4awvd",
+          "featureSchemaId": "clylpwra80ccc070085zagwe1",
+          "value": "32",
+          "label": "32",
+          "position": 17,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra80ccf0700dw90hb4a",
+          "featureSchemaId": "clylpwra80cce0700281cc694",
+          "value": "33",
+          "label": "33",
+          "position": 18,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra80cch0700eedj463c",
+          "featureSchemaId": "clylpwra80ccg07004adt51wo",
+          "value": "34",
+          "label": "34",
+          "position": 19,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra80ccj07005dvkbi8s",
+          "featureSchemaId": "clylpwra80cci07001o9m7ro0",
+          "value": "35",
+          "label": "35",
+          "position": 20,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra80ccl0700ft04c8zo",
+          "featureSchemaId": "clylpwra80cck07009a0v4mf0",
+          "value": "36",
+          "label": "36",
+          "position": 21,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra80ccn07009cyy6col",
+          "featureSchemaId": "clylpwra80ccm07001azb1pak",
+          "value": "37",
+          "label": "37",
+          "position": 22,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra80ccp0700149n87ia",
+          "featureSchemaId": "clylpwra80cco07009wqaee6n",
+          "value": "38",
+          "label": "38",
+          "position": 23,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra80ccr0700fiusdc1p",
+          "featureSchemaId": "clylpwra80ccq07001elphh4j",
+          "value": "41",
+          "label": "41",
+          "position": 24,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra90cct0700gna816i7",
+          "featureSchemaId": "clylpwra90ccs0700418nbp3n",
+          "value": "42",
+          "label": "42",
+          "position": 25,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra90ccv0700fimj8xgk",
+          "featureSchemaId": "clylpwra90ccu07006ultd2v6",
+          "value": "43",
+          "label": "43",
+          "position": 26,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra90ccx07006d4i3agw",
+          "featureSchemaId": "clylpwra90ccw0700ffpgdftb",
+          "value": "44",
+          "label": "44",
+          "position": 27,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra90ccz07006n096n8j",
+          "featureSchemaId": "clylpwra90ccy0700e8exguao",
+          "value": "45",
+          "label": "45",
+          "position": 28,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra90cd107009mulg50x",
+          "featureSchemaId": "clylpwra90cd00700555x579t",
+          "value": "46",
+          "label": "46",
+          "position": 29,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra90cd307000822b9ww",
+          "featureSchemaId": "clylpwra90cd20700fu02din8",
+          "value": "47",
+          "label": "47",
+          "position": 30,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra90cd507001dal7mkm",
+          "featureSchemaId": "clylpwra90cd40700gswu2v53",
+          "value": "48",
+          "label": "48",
+          "position": 31,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra90cd707000p4x0x82",
+          "featureSchemaId": "clylpwra90cd60700hps753as",
+          "value": "51",
+          "label": "51",
+          "position": 32,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra90cd907000y0b4v8o",
+          "featureSchemaId": "clylpwra90cd80700gtzybgz6",
+          "value": "52",
+          "label": "52",
+          "position": 33,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra90cdb0700hw3jdp2i",
+          "featureSchemaId": "clylpwra90cda0700f14x7z1o",
+          "value": "53",
+          "label": "53",
+          "position": 34,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra90cdd0700fp6dg5rh",
+          "featureSchemaId": "clylpwra90cdc070024kah9zh",
+          "value": "54",
+          "label": "54",
+          "position": 35,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra90cdf07005lnaavre",
+          "featureSchemaId": "clylpwra90cde07008x922qpz",
+          "value": "55",
+          "label": "55",
+          "position": 36,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra90cdh07003d9ubedm",
+          "featureSchemaId": "clylpwra90cdg07007j5uf6h4",
+          "value": "61",
+          "label": "61",
+          "position": 37,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra90cdj07008ohk91h7",
+          "featureSchemaId": "clylpwra90cdi0700eqlx1ku0",
+          "value": "62",
+          "label": "62",
+          "position": 38,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra90cdl0700fef44gkm",
+          "featureSchemaId": "clylpwra90cdk07002npm95nk",
+          "value": "63",
+          "label": "63",
+          "position": 39,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra90cdn0700agrla2f9",
+          "featureSchemaId": "clylpwra90cdm0700fd2vcdig",
+          "value": "64",
+          "label": "64",
+          "position": 40,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra90cdp07004go97h0k",
+          "featureSchemaId": "clylpwra90cdo07001rp6bvuq",
+          "value": "65",
+          "label": "65",
+          "position": 41,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra90cdr07001v4ge7y6",
+          "featureSchemaId": "clylpwra90cdq07009t4y1ifi",
+          "value": "71",
+          "label": "71",
+          "position": 42,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra90cdt070080l3893e",
+          "featureSchemaId": "clylpwra90cds07007l432257",
+          "value": "72",
+          "label": "72",
+          "position": 43,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra90cdv070056e0hvjp",
+          "featureSchemaId": "clylpwra90cdu0700dteyamgm",
+          "value": "73",
+          "label": "73",
+          "position": 44,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra90cdx0700h17fbx1b",
+          "featureSchemaId": "clylpwra90cdw07001sm92lr5",
+          "value": "74",
+          "label": "74",
+          "position": 45,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra90cdz0700g7s7cklq",
+          "featureSchemaId": "clylpwra90cdy07007vwkarf3",
+          "value": "75",
+          "label": "75",
+          "position": 46,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra90ce107005cja387r",
+          "featureSchemaId": "clylpwra90ce00700a9fk43sk",
+          "value": "81",
+          "label": "81",
+          "position": 47,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra90ce307000w2d6fby",
+          "featureSchemaId": "clylpwra90ce20700g0wi81jz",
+          "value": "82",
+          "label": "82",
+          "position": 48,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra90ce5070025wc3scp",
+          "featureSchemaId": "clylpwra90ce40700erbz2h1a",
+          "value": "83",
+          "label": "83",
+          "position": 49,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra90ce707005stwg0ft",
+          "featureSchemaId": "clylpwra90ce6070015vd4t88",
+          "value": "84",
+          "label": "84",
+          "position": 50,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra90ce90700boug8qum",
+          "featureSchemaId": "clylpwra90ce80700cr3459yt",
+          "value": "85",
+          "label": "85",
+          "position": 51,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra90ceb0700fird9lwj",
+          "featureSchemaId": "clylpwra90cea0700h1p7b6j4",
+          "value": "supernumery",
+          "label": "Supernumery",
+          "position": 52,
+          "options": []
+         }
+        ],
+        "position": 0
+       }
+      ],
+      "required": false,
+      "definition": {
+       "title": "Enamel",
+       "value": "enamel",
+       "color": "#800080"
+      }
+     },
+     {
+      "schemaNodeId": "clylpwr9l0bw10700fisec92j",
+      "featureSchemaId": "clyoei37007g407yhduf9ca4c",
+      "tool": "polygon",
+      "name": "Dentine",
+      "color": "#00ffff",
+      "label": "dentine",
+      "archived": false,
+      "classifications": [
+       {
+        "schemaNodeId": "clylpwr9l0bw007005vvc57on",
+        "featureSchemaId": "clylpwr9j0bt1070005k1f9p0",
+        "type": "radio",
+        "name": "tooth_number",
+        "instructions": "Tooth Number",
+        "required": true,
+        "archived": false,
+        "options": [
+         {
+          "schemaNodeId": "clylpwr9j0bt3070078l4cbk9",
+          "featureSchemaId": "clylpwr9j0bt20700fe2h5um2",
+          "value": "11",
+          "label": "11",
+          "position": 0,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9k0bt507005ao140zo",
+          "featureSchemaId": "clylpwr9j0bt40700bir96ba1",
+          "value": "12",
+          "label": "12",
+          "position": 1,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9k0bt70700cgb4hzge",
+          "featureSchemaId": "clylpwr9k0bt60700gsuq5f4t",
+          "value": "13",
+          "label": "13",
+          "position": 2,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9k0bt907006l3v7rn3",
+          "featureSchemaId": "clylpwr9k0bt807008hpr4928",
+          "value": "14",
+          "label": "14",
+          "position": 3,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9k0btb0700egiy9gb3",
+          "featureSchemaId": "clylpwr9k0bta07007lrd3bp6",
+          "value": "15",
+          "label": "15",
+          "position": 4,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9k0btd07009q22fxxi",
+          "featureSchemaId": "clylpwr9k0btc07003oe223mm",
+          "value": "16",
+          "label": "16",
+          "position": 5,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9k0btf0700azu97n5j",
+          "featureSchemaId": "clylpwr9k0bte07007s8rfrjr",
+          "value": "17",
+          "label": "17",
+          "position": 6,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9k0bth0700g5dqa4go",
+          "featureSchemaId": "clylpwr9k0btg07006xvth3to",
+          "value": "18",
+          "label": "18",
+          "position": 7,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9k0btj07004r43frkv",
+          "featureSchemaId": "clylpwr9k0bti0700abetbtgc",
+          "value": "21",
+          "label": "21",
+          "position": 8,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9k0btl0700bxljhoue",
+          "featureSchemaId": "clylpwr9k0btk07004jlkfdyq",
+          "value": "22",
+          "label": "22",
+          "position": 9,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9k0btn0700hfbq8005",
+          "featureSchemaId": "clylpwr9k0btm0700bkk1alc8",
+          "value": "23",
+          "label": "23",
+          "position": 10,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9k0btp0700gd8u41lk",
+          "featureSchemaId": "clylpwr9k0bto07005r0k04hf",
+          "value": "24",
+          "label": "24",
+          "position": 11,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9k0btr0700e6eu224q",
+          "featureSchemaId": "clylpwr9k0btq0700a4w8cfz8",
+          "value": "25",
+          "label": "25",
+          "position": 12,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9k0btt070038gu3239",
+          "featureSchemaId": "clylpwr9k0bts0700fccvhsrs",
+          "value": "26",
+          "label": "26",
+          "position": 13,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9k0btv07009jhj3axk",
+          "featureSchemaId": "clylpwr9k0btu0700839e3xhn",
+          "value": "27",
+          "label": "27",
+          "position": 14,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9k0btx070012u2gay7",
+          "featureSchemaId": "clylpwr9k0btw0700c0w9e7r0",
+          "value": "28",
+          "label": "28",
+          "position": 15,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9k0btz0700fzap0pi7",
+          "featureSchemaId": "clylpwr9k0bty0700etii7rwt",
+          "value": "31",
+          "label": "31",
+          "position": 16,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9k0bu10700bvb6amac",
+          "featureSchemaId": "clylpwr9k0bu007001mo7hdyk",
+          "value": "32",
+          "label": "32",
+          "position": 17,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9k0bu307009s7282zr",
+          "featureSchemaId": "clylpwr9k0bu207008aasc7lk",
+          "value": "33",
+          "label": "33",
+          "position": 18,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9k0bu507007xt80sp5",
+          "featureSchemaId": "clylpwr9k0bu407003v5zht6d",
+          "value": "34",
+          "label": "34",
+          "position": 19,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9k0bu707007obhcw64",
+          "featureSchemaId": "clylpwr9k0bu607003r9sd8ui",
+          "value": "35",
+          "label": "35",
+          "position": 20,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9k0bu90700ad8ognql",
+          "featureSchemaId": "clylpwr9k0bu80700byqb3yhi",
+          "value": "36",
+          "label": "36",
+          "position": 21,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9k0bub07003vsr84il",
+          "featureSchemaId": "clylpwr9k0bua07007075d3yp",
+          "value": "37",
+          "label": "37",
+          "position": 22,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9k0bud07009aop8y0k",
+          "featureSchemaId": "clylpwr9k0buc0700285s5vlw",
+          "value": "38",
+          "label": "38",
+          "position": 23,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9k0buf0700eocb8ghe",
+          "featureSchemaId": "clylpwr9k0bue07008hbkbovy",
+          "value": "41",
+          "label": "41",
+          "position": 24,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9k0buh07005y27en3b",
+          "featureSchemaId": "clylpwr9k0bug07006w1a0sje",
+          "value": "42",
+          "label": "42",
+          "position": 25,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9k0buj07006phd6x4x",
+          "featureSchemaId": "clylpwr9k0bui0700bvr6dsbd",
+          "value": "43",
+          "label": "43",
+          "position": 26,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9k0bul07002dbi1sm2",
+          "featureSchemaId": "clylpwr9k0buk0700cudo0tv3",
+          "value": "44",
+          "label": "44",
+          "position": 27,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9k0bun07001if1g8po",
+          "featureSchemaId": "clylpwr9k0bum070017go0atc",
+          "value": "45",
+          "label": "45",
+          "position": 28,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9k0bup07004gyu0poc",
+          "featureSchemaId": "clylpwr9k0buo07001qh003ut",
+          "value": "46",
+          "label": "46",
+          "position": 29,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9k0bur0700dpe7bamp",
+          "featureSchemaId": "clylpwr9k0buq07007ngi7zy3",
+          "value": "47",
+          "label": "47",
+          "position": 30,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9k0but07005f4ah29s",
+          "featureSchemaId": "clylpwr9k0bus07006yctax81",
+          "value": "48",
+          "label": "48",
+          "position": 31,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9k0buv070042kv70p9",
+          "featureSchemaId": "clylpwr9k0buu0700085r846p",
+          "value": "51",
+          "label": "51",
+          "position": 32,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9l0bux0700e3pk6uzj",
+          "featureSchemaId": "clylpwr9k0buw0700ce3ghxgc",
+          "value": "52",
+          "label": "52",
+          "position": 33,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9l0buz07004oe1aee4",
+          "featureSchemaId": "clylpwr9l0buy07001d4nbdfo",
+          "value": "53",
+          "label": "53",
+          "position": 34,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9l0bv10700gmevfo6z",
+          "featureSchemaId": "clylpwr9l0bv007006e9ihght",
+          "value": "54",
+          "label": "54",
+          "position": 35,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9l0bv30700aylfa2qq",
+          "featureSchemaId": "clylpwr9l0bv20700d7p3g73t",
+          "value": "55",
+          "label": "55",
+          "position": 36,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9l0bv507003i6jar5s",
+          "featureSchemaId": "clylpwr9l0bv40700c5if18qz",
+          "value": "61",
+          "label": "61",
+          "position": 37,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9l0bv70700dv9hdrjw",
+          "featureSchemaId": "clylpwr9l0bv60700dyxj9l31",
+          "value": "62",
+          "label": "62",
+          "position": 38,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9l0bv907008yh60rjj",
+          "featureSchemaId": "clylpwr9l0bv80700g8j77psd",
+          "value": "63",
+          "label": "63",
+          "position": 39,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9l0bvb07004xwuf7yc",
+          "featureSchemaId": "clylpwr9l0bva07005rbf23en",
+          "value": "64",
+          "label": "64",
+          "position": 40,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9l0bvd0700fauz2dby",
+          "featureSchemaId": "clylpwr9l0bvc0700edzx15ie",
+          "value": "65",
+          "label": "65",
+          "position": 41,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9l0bvf0700grkkaoii",
+          "featureSchemaId": "clylpwr9l0bve07009p5j4zbi",
+          "value": "71",
+          "label": "71",
+          "position": 42,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9l0bvh0700bzavh957",
+          "featureSchemaId": "clylpwr9l0bvg070071tf9x5k",
+          "value": "72",
+          "label": "72",
+          "position": 43,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9l0bvj07007391gi8z",
+          "featureSchemaId": "clylpwr9l0bvi0700820zdqt5",
+          "value": "73",
+          "label": "73",
+          "position": 44,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9l0bvl070093ezfr80",
+          "featureSchemaId": "clylpwr9l0bvk070023nk3a27",
+          "value": "74",
+          "label": "74",
+          "position": 45,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9l0bvn0700bfmg705f",
+          "featureSchemaId": "clylpwr9l0bvm0700gpuq314g",
+          "value": "75",
+          "label": "75",
+          "position": 46,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9l0bvp07003e2daxd9",
+          "featureSchemaId": "clylpwr9l0bvo0700379l2eki",
+          "value": "81",
+          "label": "81",
+          "position": 47,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9l0bvr07005fpabjot",
+          "featureSchemaId": "clylpwr9l0bvq0700bhqo48lm",
+          "value": "82",
+          "label": "82",
+          "position": 48,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9l0bvt0700emz0ewpj",
+          "featureSchemaId": "clylpwr9l0bvs07006ay769em",
+          "value": "83",
+          "label": "83",
+          "position": 49,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9l0bvv0700cvyq9iev",
+          "featureSchemaId": "clylpwr9l0bvu0700ebsm0bw4",
+          "value": "84",
+          "label": "84",
+          "position": 50,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9l0bvx070053ufekr5",
+          "featureSchemaId": "clylpwr9l0bvw07004i3talub",
+          "value": "85",
+          "label": "85",
+          "position": 51,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9l0bvz0700ec7440e6",
+          "featureSchemaId": "clylpwr9l0bvy07005y4shlo3",
+          "value": "supernumerary",
+          "label": "Supernumerary",
+          "position": 52,
+          "options": []
+         }
+        ],
+        "position": 0
+       }
+      ],
+      "required": false,
+      "definition": {
+       "title": "Dentine",
+       "value": "dentine",
+       "color": "#00ffff"
+      }
+     },
+     {
+      "schemaNodeId": "clylpwr9p0c250700asxa2avp",
+      "featureSchemaId": "clyoei36u07bj07yh2ig9hp7s",
+      "tool": "polygon",
+      "name": "Restoration",
+      "color": "#e8ebe8",
+      "label": "restoration",
+      "archived": false,
+      "classifications": [
+       {
+        "schemaNodeId": "clylpwr9p0c240700dhhob486",
+        "featureSchemaId": "clylpwr9o0bz5070080hthm4k",
+        "type": "radio",
+        "name": "tooth_number",
+        "instructions": "Tooth Number",
+        "required": true,
+        "archived": false,
+        "options": [
+         {
+          "schemaNodeId": "clylpwr9o0bz70700cewj2dp3",
+          "featureSchemaId": "clylpwr9o0bz60700f4x9ee8j",
+          "value": "11",
+          "label": "11",
+          "position": 0,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9o0bz9070023px8h49",
+          "featureSchemaId": "clylpwr9o0bz8070005sw938p",
+          "value": "12",
+          "label": "12",
+          "position": 1,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9o0bzb0700fs3i5bsh",
+          "featureSchemaId": "clylpwr9o0bza0700g7qxg2cw",
+          "value": "13",
+          "label": "13",
+          "position": 2,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9o0bzd0700cmv8cz2u",
+          "featureSchemaId": "clylpwr9o0bzc0700bsfn1k76",
+          "value": "14",
+          "label": "14",
+          "position": 3,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9o0bzf07006qj1gwd6",
+          "featureSchemaId": "clylpwr9o0bze070029n79vex",
+          "value": "15",
+          "label": "15",
+          "position": 4,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9o0bzh070087tt8m33",
+          "featureSchemaId": "clylpwr9o0bzg07001rno3brp",
+          "value": "16",
+          "label": "16",
+          "position": 5,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9o0bzj070012739acx",
+          "featureSchemaId": "clylpwr9o0bzi07007zyjdc3c",
+          "value": "17",
+          "label": "17",
+          "position": 6,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9o0bzl0700aysjfvgk",
+          "featureSchemaId": "clylpwr9o0bzk07008ckrem73",
+          "value": "18",
+          "label": "18",
+          "position": 7,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9o0bzn0700bvete0j7",
+          "featureSchemaId": "clylpwr9o0bzm070024eq81ws",
+          "value": "21",
+          "label": "21",
+          "position": 8,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9o0bzp07001o5j4k32",
+          "featureSchemaId": "clylpwr9o0bzo0700d0znfmjc",
+          "value": "22",
+          "label": "22",
+          "position": 9,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9o0bzr07005qq1dj03",
+          "featureSchemaId": "clylpwr9o0bzq0700clcv8mqt",
+          "value": "23",
+          "label": "23",
+          "position": 10,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9o0bzt070046ivb72d",
+          "featureSchemaId": "clylpwr9o0bzs0700eqaz1q4q",
+          "value": "24",
+          "label": "24",
+          "position": 11,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9o0bzv0700b7neety7",
+          "featureSchemaId": "clylpwr9o0bzu0700h97d3xg7",
+          "value": "25",
+          "label": "25",
+          "position": 12,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9o0bzx0700hycqdsro",
+          "featureSchemaId": "clylpwr9o0bzw0700bbi21uck",
+          "value": "26",
+          "label": "26",
+          "position": 13,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9o0bzz0700cnyy3ssz",
+          "featureSchemaId": "clylpwr9o0bzy07008dbkcbi4",
+          "value": "27",
+          "label": "27",
+          "position": 14,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9o0c0107009h8jhc3c",
+          "featureSchemaId": "clylpwr9o0c0007008jdi1iqs",
+          "value": "28",
+          "label": "28",
+          "position": 15,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9o0c030700cl5kaq69",
+          "featureSchemaId": "clylpwr9o0c020700bmi00e96",
+          "value": "31",
+          "label": "31",
+          "position": 16,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9o0c0507008ed9b9f2",
+          "featureSchemaId": "clylpwr9o0c0407003x09bep4",
+          "value": "32",
+          "label": "32",
+          "position": 17,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9o0c070700411rg4e7",
+          "featureSchemaId": "clylpwr9o0c0607002txv2mb1",
+          "value": "33",
+          "label": "33",
+          "position": 18,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9o0c090700hlug6ktl",
+          "featureSchemaId": "clylpwr9o0c08070098ija9c0",
+          "value": "34",
+          "label": "34",
+          "position": 19,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9o0c0b070013c574i4",
+          "featureSchemaId": "clylpwr9o0c0a0700af4rb5f2",
+          "value": "35",
+          "label": "35",
+          "position": 20,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9p0c0d07009dital93",
+          "featureSchemaId": "clylpwr9o0c0c07009q85eeqc",
+          "value": "36",
+          "label": "36",
+          "position": 21,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9p0c0f07001u8z8n3a",
+          "featureSchemaId": "clylpwr9p0c0e0700bpik54qh",
+          "value": "37",
+          "label": "37",
+          "position": 22,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9p0c0h07001x7e6zly",
+          "featureSchemaId": "clylpwr9p0c0g0700gse16epn",
+          "value": "38",
+          "label": "38",
+          "position": 23,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9p0c0j070007xpeg0v",
+          "featureSchemaId": "clylpwr9p0c0i07009u11623r",
+          "value": "41",
+          "label": "41",
+          "position": 24,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9p0c0l0700db58he7g",
+          "featureSchemaId": "clylpwr9p0c0k07003vfy0kjl",
+          "value": "42",
+          "label": "42",
+          "position": 25,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9p0c0n07006lhh95dl",
+          "featureSchemaId": "clylpwr9p0c0m0700biwkev6g",
+          "value": "43",
+          "label": "43",
+          "position": 26,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9p0c0p0700balyhew7",
+          "featureSchemaId": "clylpwr9p0c0o07008qfbgti5",
+          "value": "44",
+          "label": "44",
+          "position": 27,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9p0c0r07008ncw728k",
+          "featureSchemaId": "clylpwr9p0c0q0700568k2u2d",
+          "value": "45",
+          "label": "45",
+          "position": 28,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9p0c0t0700317o3xhn",
+          "featureSchemaId": "clylpwr9p0c0s07005jn9gwww",
+          "value": "46",
+          "label": "46",
+          "position": 29,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9p0c0v07004kqx2z6t",
+          "featureSchemaId": "clylpwr9p0c0u0700d5r84rtp",
+          "value": "47",
+          "label": "47",
+          "position": 30,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9p0c0x07000zjrftf9",
+          "featureSchemaId": "clylpwr9p0c0w070052ebfw9g",
+          "value": "48",
+          "label": "48",
+          "position": 31,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9p0c0z0700anikagwk",
+          "featureSchemaId": "clylpwr9p0c0y0700a8ya2axy",
+          "value": "51",
+          "label": "51",
+          "position": 32,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9p0c1107003f106b8d",
+          "featureSchemaId": "clylpwr9p0c100700dv0gh7zn",
+          "value": "52",
+          "label": "52",
+          "position": 33,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9p0c1307008v9m7l09",
+          "featureSchemaId": "clylpwr9p0c120700dwu2b3bc",
+          "value": "53",
+          "label": "53",
+          "position": 34,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9p0c150700c2ep0ig9",
+          "featureSchemaId": "clylpwr9p0c1407000hgaapdb",
+          "value": "54",
+          "label": "54",
+          "position": 35,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9p0c170700cnfb0dy9",
+          "featureSchemaId": "clylpwr9p0c160700bpid8sgp",
+          "value": "55",
+          "label": "55",
+          "position": 36,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9p0c19070028bhdt5x",
+          "featureSchemaId": "clylpwr9p0c1807002u3xh2p5",
+          "value": "61",
+          "label": "61",
+          "position": 37,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9p0c1b0700e4mgcycv",
+          "featureSchemaId": "clylpwr9p0c1a07007ubp0vgr",
+          "value": "62",
+          "label": "62",
+          "position": 38,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9p0c1d07009lwoc3xl",
+          "featureSchemaId": "clylpwr9p0c1c0700ap2x2oxu",
+          "value": "63",
+          "label": "63",
+          "position": 39,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9p0c1f0700g44cfru3",
+          "featureSchemaId": "clylpwr9p0c1e0700d3314q12",
+          "value": "64",
+          "label": "64",
+          "position": 40,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9p0c1h070009hy663d",
+          "featureSchemaId": "clylpwr9p0c1g0700at8k65os",
+          "value": "65",
+          "label": "65",
+          "position": 41,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9p0c1j0700acsf2qxp",
+          "featureSchemaId": "clylpwr9p0c1i07005bbg4cpn",
+          "value": "71",
+          "label": "71",
+          "position": 42,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9p0c1l0700ec0277w0",
+          "featureSchemaId": "clylpwr9p0c1k0700169k5yhy",
+          "value": "72",
+          "label": "72",
+          "position": 43,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9p0c1n07002fac126f",
+          "featureSchemaId": "clylpwr9p0c1m07008cf6euk9",
+          "value": "73",
+          "label": "73",
+          "position": 44,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9p0c1p070081q8hoex",
+          "featureSchemaId": "clylpwr9p0c1o070008sgdh3p",
+          "value": "74",
+          "label": "74",
+          "position": 45,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9p0c1r07006mmyev0s",
+          "featureSchemaId": "clylpwr9p0c1q0700hsib1eqm",
+          "value": "75",
+          "label": "75",
+          "position": 46,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9p0c1t07005cy2btk9",
+          "featureSchemaId": "clylpwr9p0c1s0700cvaa739n",
+          "value": "81",
+          "label": "81",
+          "position": 47,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9p0c1v0700bq0p5zd0",
+          "featureSchemaId": "clylpwr9p0c1u0700f7xz4zvt",
+          "value": "82",
+          "label": "82",
+          "position": 48,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9p0c1x0700hupia46e",
+          "featureSchemaId": "clylpwr9p0c1w0700c8snc7i7",
+          "value": "83",
+          "label": "83",
+          "position": 49,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9p0c1z0700aig64agv",
+          "featureSchemaId": "clylpwr9p0c1y0700bm0t2s3t",
+          "value": "84",
+          "label": "84",
+          "position": 50,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9p0c2107004miqhwz4",
+          "featureSchemaId": "clylpwr9p0c200700aq5w8r9w",
+          "value": "85",
+          "label": "85",
+          "position": 51,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9p0c230700fkwjg5ob",
+          "featureSchemaId": "clylpwr9p0c220700agq7bnq8",
+          "value": "supernumerary",
+          "label": "Supernumerary",
+          "position": 52,
+          "options": []
+         }
+        ],
+        "position": 0
+       },
+       {
+        "schemaNodeId": "cm2k1u5v501xl073o680f6r3p",
+        "featureSchemaId": "cm2k1u5v501xg073o0tcs91f1",
+        "type": "radio",
+        "name": "restoration_classification",
+        "instructions": "Restoration Classification",
+        "required": true,
+        "archived": false,
+        "options": [
+         {
+          "schemaNodeId": "cm2k1u5v501xi073ob24d8cxv",
+          "featureSchemaId": "cm2k1u5v501xh073oah6k4zw8",
+          "value": "metallic",
+          "label": "Metallic",
+          "position": 0,
+          "options": []
+         },
+         {
+          "schemaNodeId": "cm2k1u5v501xk073o9sixe9xc",
+          "featureSchemaId": "cm2k1u5v501xj073od7e48fxy",
+          "value": "non_metallic",
+          "label": "Non-Metallic",
+          "position": 1,
+          "options": []
+         }
+        ],
+        "position": 1
+       }
+      ],
+      "required": false,
+      "definition": {
+       "title": "Restoration",
+       "value": "restoration",
+       "color": "#e8ebe8"
+      }
+     },
+     {
+      "schemaNodeId": "clylpwr9r0c570700h38c650j",
+      "featureSchemaId": "clyoei36w07d207yh5zvi1esu",
+      "tool": "polygon",
+      "name": "Crown",
+      "color": "#a7c5a7",
+      "label": "crown",
+      "archived": false,
+      "classifications": [
+       {
+        "schemaNodeId": "clylpwr9r0c560700dc008wh3",
+        "featureSchemaId": "clylpwr9q0c2707006s43ccx0",
+        "type": "radio",
+        "name": "tooth_number",
+        "instructions": "Tooth Number",
+        "required": true,
+        "archived": false,
+        "options": [
+         {
+          "schemaNodeId": "clylpwr9q0c2907004zge6sb0",
+          "featureSchemaId": "clylpwr9q0c280700arkbfpcx",
+          "value": "11",
+          "label": "11",
+          "position": 0,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9q0c2b0700buhzdkar",
+          "featureSchemaId": "clylpwr9q0c2a07006m7d5zuv",
+          "value": "12",
+          "label": "12",
+          "position": 1,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9q0c2d0700bkfzd7z9",
+          "featureSchemaId": "clylpwr9q0c2c0700492232kd",
+          "value": "13",
+          "label": "13",
+          "position": 2,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9q0c2f07007a16bj8i",
+          "featureSchemaId": "clylpwr9q0c2e0700eubk1u66",
+          "value": "14",
+          "label": "14",
+          "position": 3,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9q0c2h0700ckkm54oq",
+          "featureSchemaId": "clylpwr9q0c2g07001vl5daay",
+          "value": "15",
+          "label": "15",
+          "position": 4,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9q0c2j0700fdg61mlk",
+          "featureSchemaId": "clylpwr9q0c2i07001t3k9yyb",
+          "value": "16",
+          "label": "16",
+          "position": 5,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9q0c2l0700gy9na54l",
+          "featureSchemaId": "clylpwr9q0c2k0700211hc90i",
+          "value": "17",
+          "label": "17",
+          "position": 6,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9q0c2n07007di9a5gj",
+          "featureSchemaId": "clylpwr9q0c2m0700cbiv14mi",
+          "value": "18",
+          "label": "18",
+          "position": 7,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9q0c2p07006dbk99fn",
+          "featureSchemaId": "clylpwr9q0c2o07007w13fsix",
+          "value": "21",
+          "label": "21",
+          "position": 8,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9q0c2r0700awxq964n",
+          "featureSchemaId": "clylpwr9q0c2q0700aq63b7ia",
+          "value": "22",
+          "label": "22",
+          "position": 9,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9q0c2t07006wql6t47",
+          "featureSchemaId": "clylpwr9q0c2s07006r2xgkdm",
+          "value": "23",
+          "label": "23",
+          "position": 10,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9q0c2v070015jv8qo8",
+          "featureSchemaId": "clylpwr9q0c2u0700gduhcn3q",
+          "value": "24",
+          "label": "24",
+          "position": 11,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9q0c2x0700e45l6csk",
+          "featureSchemaId": "clylpwr9q0c2w0700bbhzb70d",
+          "value": "25",
+          "label": "25",
+          "position": 12,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9q0c2z0700g06u6yky",
+          "featureSchemaId": "clylpwr9q0c2y0700fpdya69t",
+          "value": "26",
+          "label": "26",
+          "position": 13,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9q0c31070046tj4jpz",
+          "featureSchemaId": "clylpwr9q0c300700dp821rta",
+          "value": "27",
+          "label": "27",
+          "position": 14,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9q0c330700h78k9zze",
+          "featureSchemaId": "clylpwr9q0c3207005454h1e5",
+          "value": "28",
+          "label": "28",
+          "position": 15,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9q0c3507006iptggoi",
+          "featureSchemaId": "clylpwr9q0c3407005zarfn68",
+          "value": "31",
+          "label": "31",
+          "position": 16,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9q0c3707006cnnazwz",
+          "featureSchemaId": "clylpwr9q0c360700h3142xqq",
+          "value": "32",
+          "label": "32",
+          "position": 17,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9q0c3907003rir8d8o",
+          "featureSchemaId": "clylpwr9q0c3807004v8phffn",
+          "value": "33",
+          "label": "33",
+          "position": 18,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9q0c3b07002k1q29eb",
+          "featureSchemaId": "clylpwr9q0c3a0700a1d997f1",
+          "value": "34",
+          "label": "34",
+          "position": 19,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9q0c3d0700cvj47m5z",
+          "featureSchemaId": "clylpwr9q0c3c070096nw5v2b",
+          "value": "35",
+          "label": "35",
+          "position": 20,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9q0c3f07007pa74z20",
+          "featureSchemaId": "clylpwr9q0c3e07000g9wezmf",
+          "value": "36",
+          "label": "36",
+          "position": 21,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9r0c3h07009xso3717",
+          "featureSchemaId": "clylpwr9q0c3g0700f1c682jn",
+          "value": "37",
+          "label": "37",
+          "position": 22,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9r0c3j07006t5j2chz",
+          "featureSchemaId": "clylpwr9r0c3i07002vdf3r6i",
+          "value": "38",
+          "label": "38",
+          "position": 23,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9r0c3l07001uwg9w50",
+          "featureSchemaId": "clylpwr9r0c3k0700ags288f6",
+          "value": "41",
+          "label": "41",
+          "position": 24,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9r0c3n0700b47xbowg",
+          "featureSchemaId": "clylpwr9r0c3m07001nll2gbh",
+          "value": "42",
+          "label": "42",
+          "position": 25,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9r0c3p0700h3ob7zxy",
+          "featureSchemaId": "clylpwr9r0c3o0700626sg9gf",
+          "value": "43",
+          "label": "43",
+          "position": 26,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9r0c3r07008571b3ep",
+          "featureSchemaId": "clylpwr9r0c3q0700ft7a4f0k",
+          "value": "44",
+          "label": "44",
+          "position": 27,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9r0c3t07009ppn0d4y",
+          "featureSchemaId": "clylpwr9r0c3s07002h5c3bqe",
+          "value": "45",
+          "label": "45",
+          "position": 28,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9r0c3v0700a5i98d9i",
+          "featureSchemaId": "clylpwr9r0c3u070080m76bfr",
+          "value": "46",
+          "label": "46",
+          "position": 29,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9r0c3x07006jnt0mby",
+          "featureSchemaId": "clylpwr9r0c3w07005megb8z2",
+          "value": "47",
+          "label": "47",
+          "position": 30,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9r0c3z07005cby2g05",
+          "featureSchemaId": "clylpwr9r0c3y0700blkq6zhe",
+          "value": "48",
+          "label": "48",
+          "position": 31,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9r0c4107004ljd8n8z",
+          "featureSchemaId": "clylpwr9r0c4007000l1r7voj",
+          "value": "51",
+          "label": "51",
+          "position": 32,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9r0c430700g7984eyg",
+          "featureSchemaId": "clylpwr9r0c4207006wmw6id4",
+          "value": "52",
+          "label": "52",
+          "position": 33,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9r0c45070008787k1x",
+          "featureSchemaId": "clylpwr9r0c4407008buzczf9",
+          "value": "53",
+          "label": "53",
+          "position": 34,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9r0c470700bi287vf8",
+          "featureSchemaId": "clylpwr9r0c460700erde7vzz",
+          "value": "54",
+          "label": "54",
+          "position": 35,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9r0c490700d7vg9420",
+          "featureSchemaId": "clylpwr9r0c4807001nf0h3hm",
+          "value": "55",
+          "label": "55",
+          "position": 36,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9r0c4b0700a7nc5csq",
+          "featureSchemaId": "clylpwr9r0c4a0700fdm06wlk",
+          "value": "61",
+          "label": "61",
+          "position": 37,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9r0c4d0700db9z9so9",
+          "featureSchemaId": "clylpwr9r0c4c070023e24mxy",
+          "value": "62",
+          "label": "62",
+          "position": 38,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9r0c4f0700f8vt3y6w",
+          "featureSchemaId": "clylpwr9r0c4e07009lxgeizg",
+          "value": "63",
+          "label": "63",
+          "position": 39,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9r0c4h0700544g8x3n",
+          "featureSchemaId": "clylpwr9r0c4g070000vocp0l",
+          "value": "64",
+          "label": "64",
+          "position": 40,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9r0c4j070093veg16b",
+          "featureSchemaId": "clylpwr9r0c4i070020tvd8ja",
+          "value": "65",
+          "label": "65",
+          "position": 41,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9r0c4l0700cdea9blm",
+          "featureSchemaId": "clylpwr9r0c4k07005nppgwiu",
+          "value": "71",
+          "label": "71",
+          "position": 42,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9r0c4n0700h1g4219d",
+          "featureSchemaId": "clylpwr9r0c4m0700dr1i4ry6",
+          "value": "72",
+          "label": "72",
+          "position": 43,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9r0c4p0700fkks11sf",
+          "featureSchemaId": "clylpwr9r0c4o0700ejxc8vnf",
+          "value": "73",
+          "label": "73",
+          "position": 44,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9r0c4r0700d74wcw9a",
+          "featureSchemaId": "clylpwr9r0c4q07001539ejzk",
+          "value": "74",
+          "label": "74",
+          "position": 45,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9r0c4t07002e8d7fan",
+          "featureSchemaId": "clylpwr9r0c4s070083jeg3nw",
+          "value": "75",
+          "label": "75",
+          "position": 46,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9r0c4v07009t0z3hww",
+          "featureSchemaId": "clylpwr9r0c4u07008pc3grp6",
+          "value": "81",
+          "label": "81",
+          "position": 47,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9r0c4x0700ffvl6uob",
+          "featureSchemaId": "clylpwr9r0c4w0700g7tuc5yy",
+          "value": "82",
+          "label": "82",
+          "position": 48,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9r0c4z0700hsxj6roc",
+          "featureSchemaId": "clylpwr9r0c4y07008obn2zai",
+          "value": "83",
+          "label": "83",
+          "position": 49,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9r0c510700dyiwb1gj",
+          "featureSchemaId": "clylpwr9r0c5007009ft55p73",
+          "value": "84",
+          "label": "84",
+          "position": 50,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9r0c530700ggy994zh",
+          "featureSchemaId": "clylpwr9r0c5207005nrpeate",
+          "value": "85",
+          "label": "85",
+          "position": 51,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9r0c550700a5s6gq4p",
+          "featureSchemaId": "clylpwr9r0c540700gg2k5b3d",
+          "value": "supernumerary",
+          "label": "Supernumerary",
+          "position": 52,
+          "options": []
+         },
+         {
+          "schemaNodeId": "cm115ak1q01sl07041h3o7hv0",
+          "featureSchemaId": "cm115ak1q01sk07047c7sb0gl",
+          "value": "extra_tooth",
+          "label": "extra Tooth",
+          "position": 53,
+          "options": []
+         }
+        ],
+        "position": 0
+       }
+      ],
+      "required": false,
+      "definition": {
+       "title": "Crown",
+       "value": "crown",
+       "color": "#a7c5a7"
+      }
+     },
+     {
+      "schemaNodeId": "clylpwra10c890700b8btfkgv",
+      "featureSchemaId": "clyoei36y07el07yh27bleqm0",
+      "tool": "polygon",
+      "name": "Root Canal Filling",
+      "color": "#6f8383",
+      "label": "root_canal_filling",
+      "archived": false,
+      "classifications": [
+       {
+        "schemaNodeId": "clylpwra10c880700hjas0t82",
+        "featureSchemaId": "clylpwr9z0c5907008j5y371l",
+        "type": "radio",
+        "name": "tooth_number",
+        "instructions": "Tooth Number",
+        "required": true,
+        "archived": false,
+        "options": [
+         {
+          "schemaNodeId": "clylpwr9z0c5b070083tn33ih",
+          "featureSchemaId": "clylpwr9z0c5a0700einkb05p",
+          "value": "11",
+          "label": "11",
+          "position": 0,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9z0c5d0700f74q10py",
+          "featureSchemaId": "clylpwr9z0c5c0700hwnp3ndy",
+          "value": "12",
+          "label": "12",
+          "position": 1,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9z0c5f070037uqdb2d",
+          "featureSchemaId": "clylpwr9z0c5e07007qulfwv6",
+          "value": "13",
+          "label": "13",
+          "position": 2,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9z0c5h0700b6ifgear",
+          "featureSchemaId": "clylpwr9z0c5g07008mkahzjv",
+          "value": "14",
+          "label": "14",
+          "position": 3,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9z0c5j07001fkzg4l1",
+          "featureSchemaId": "clylpwr9z0c5i0700666d0zyx",
+          "value": "15",
+          "label": "15",
+          "position": 4,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwr9z0c5l0700ejyj0cxg",
+          "featureSchemaId": "clylpwr9z0c5k0700chk9h5aa",
+          "value": "16",
+          "label": "16",
+          "position": 5,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra00c5n0700fqtq963y",
+          "featureSchemaId": "clylpwr9z0c5m0700h6ns9kc5",
+          "value": "17",
+          "label": "17",
+          "position": 6,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra00c5p0700h0lbcbmy",
+          "featureSchemaId": "clylpwra00c5o07002zht0qbu",
+          "value": "18",
+          "label": "18",
+          "position": 7,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra00c5r0700fptcc97k",
+          "featureSchemaId": "clylpwra00c5q07006pym0ja9",
+          "value": "21",
+          "label": "21",
+          "position": 8,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra00c5t0700era9gopf",
+          "featureSchemaId": "clylpwra00c5s070024tcbk0h",
+          "value": "22",
+          "label": "22",
+          "position": 9,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra00c5v07000tkde51s",
+          "featureSchemaId": "clylpwra00c5u0700hhweccmt",
+          "value": "23",
+          "label": "23",
+          "position": 10,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra00c5x07004vie078i",
+          "featureSchemaId": "clylpwra00c5w0700663n8c3i",
+          "value": "24",
+          "label": "24",
+          "position": 11,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra00c5z07002vwr547u",
+          "featureSchemaId": "clylpwra00c5y0700ceef7gwt",
+          "value": "25",
+          "label": "25",
+          "position": 12,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra00c61070038ak3bg6",
+          "featureSchemaId": "clylpwra00c60070081nj1qbb",
+          "value": "26",
+          "label": "26",
+          "position": 13,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra00c630700abmn2nzy",
+          "featureSchemaId": "clylpwra00c620700209z1e1q",
+          "value": "27",
+          "label": "27",
+          "position": 14,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra00c6507000ju32q0m",
+          "featureSchemaId": "clylpwra00c6407002dtucft4",
+          "value": "28",
+          "label": "28",
+          "position": 15,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra00c670700evx135nf",
+          "featureSchemaId": "clylpwra00c6607001n1za1wj",
+          "value": "31",
+          "label": "31",
+          "position": 16,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra00c6907000a2l360p",
+          "featureSchemaId": "clylpwra00c680700fs0hbxm4",
+          "value": "32",
+          "label": "32",
+          "position": 17,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra00c6b0700bomk9fk8",
+          "featureSchemaId": "clylpwra00c6a070012pw1qqa",
+          "value": "33",
+          "label": "33",
+          "position": 18,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra00c6d07007nyj6e9k",
+          "featureSchemaId": "clylpwra00c6c0700gavi9i4e",
+          "value": "34",
+          "label": "34",
+          "position": 19,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra00c6f0700cbt0dvkg",
+          "featureSchemaId": "clylpwra00c6e0700e87eeyue",
+          "value": "35",
+          "label": "35",
+          "position": 20,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra00c6h07007z8q9bue",
+          "featureSchemaId": "clylpwra00c6g07003e4fa9db",
+          "value": "36",
+          "label": "36",
+          "position": 21,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra00c6j07005830f7sq",
+          "featureSchemaId": "clylpwra00c6i070051ayhtkp",
+          "value": "37",
+          "label": "37",
+          "position": 22,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra00c6l0700dpnv43mi",
+          "featureSchemaId": "clylpwra00c6k07001zgz65lp",
+          "value": "38",
+          "label": "38",
+          "position": 23,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra00c6n07008o7lhjj1",
+          "featureSchemaId": "clylpwra00c6m0700cok3837g",
+          "value": "41",
+          "label": "41",
+          "position": 24,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra00c6p07004j3xhe57",
+          "featureSchemaId": "clylpwra00c6o07009ts64bah",
+          "value": "42",
+          "label": "42",
+          "position": 25,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra00c6r0700320w9daq",
+          "featureSchemaId": "clylpwra00c6q07000nela15r",
+          "value": "43",
+          "label": "43",
+          "position": 26,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra00c6t0700ahze4wmt",
+          "featureSchemaId": "clylpwra00c6s07005x1tavp5",
+          "value": "44",
+          "label": "44",
+          "position": 27,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra00c6v07008ak42kr7",
+          "featureSchemaId": "clylpwra00c6u070003qxdxha",
+          "value": "45",
+          "label": "45",
+          "position": 28,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra00c6x0700hr6da1d3",
+          "featureSchemaId": "clylpwra00c6w07006xbubhwg",
+          "value": "46",
+          "label": "46",
+          "position": 29,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra00c6z07007fvngbai",
+          "featureSchemaId": "clylpwra00c6y0700hv5u5r56",
+          "value": "47",
+          "label": "47",
+          "position": 30,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra00c710700htbq2i0h",
+          "featureSchemaId": "clylpwra00c7007003azpdjsv",
+          "value": "48",
+          "label": "48",
+          "position": 31,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra00c7307009z2bafk4",
+          "featureSchemaId": "clylpwra00c720700fcrd9gmr",
+          "value": "51",
+          "label": "51",
+          "position": 32,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra00c7507008d56a1az",
+          "featureSchemaId": "clylpwra00c740700buhi9ed0",
+          "value": "52",
+          "label": "52",
+          "position": 33,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra00c77070050pghc4q",
+          "featureSchemaId": "clylpwra00c760700aycr4eic",
+          "value": "53",
+          "label": "53",
+          "position": 34,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra00c7907007b6s6o7o",
+          "featureSchemaId": "clylpwra00c780700f6pl4d91",
+          "value": "54",
+          "label": "54",
+          "position": 35,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra00c7b07007iicfij1",
+          "featureSchemaId": "clylpwra00c7a07003je8e5gu",
+          "value": "55",
+          "label": "55",
+          "position": 36,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra00c7d07008b4mgll2",
+          "featureSchemaId": "clylpwra00c7c0700fxxgfhjj",
+          "value": "61",
+          "label": "61",
+          "position": 37,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra00c7f07003bde8q2r",
+          "featureSchemaId": "clylpwra00c7e070067bpcep3",
+          "value": "62",
+          "label": "62",
+          "position": 38,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra00c7h07002eb10b8n",
+          "featureSchemaId": "clylpwra00c7g07002mlt9ms2",
+          "value": "63",
+          "label": "63",
+          "position": 39,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra00c7j0700fo349384",
+          "featureSchemaId": "clylpwra00c7i0700d0hx0xcd",
+          "value": "64",
+          "label": "64",
+          "position": 40,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra00c7l0700ha4e0y4q",
+          "featureSchemaId": "clylpwra00c7k0700bjv2fces",
+          "value": "65",
+          "label": "65",
+          "position": 41,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra00c7n0700dk2o86gz",
+          "featureSchemaId": "clylpwra00c7m0700b8qhg7n1",
+          "value": "71",
+          "label": "71",
+          "position": 42,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra00c7p07004vy63jki",
+          "featureSchemaId": "clylpwra00c7o07003gtncb81",
+          "value": "72",
+          "label": "72",
+          "position": 43,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra00c7r0700ac1z9rz1",
+          "featureSchemaId": "clylpwra00c7q070008w48v77",
+          "value": "73",
+          "label": "73",
+          "position": 44,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra10c7t07001o7dcktf",
+          "featureSchemaId": "clylpwra00c7s070080t7czhq",
+          "value": "74",
+          "label": "74",
+          "position": 45,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra10c7v0700emlhg6fy",
+          "featureSchemaId": "clylpwra10c7u0700esbhb38j",
+          "value": "75",
+          "label": "75",
+          "position": 46,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra10c7x07005om1fwap",
+          "featureSchemaId": "clylpwra10c7w0700h9fffet3",
+          "value": "81",
+          "label": "81",
+          "position": 47,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra10c7z07004e346xwb",
+          "featureSchemaId": "clylpwra10c7y07009t9a7a8v",
+          "value": "82",
+          "label": "82",
+          "position": 48,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra10c810700c389f2vf",
+          "featureSchemaId": "clylpwra10c80070020weaplg",
+          "value": "83",
+          "label": "83",
+          "position": 49,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra10c83070023vffnik",
+          "featureSchemaId": "clylpwra10c8207008vh9a0ao",
+          "value": "84",
+          "label": "84",
+          "position": 50,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra10c850700ar8k4zph",
+          "featureSchemaId": "clylpwra10c8407001u1871dw",
+          "value": "85",
+          "label": "85",
+          "position": 51,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra10c870700g2d5csdt",
+          "featureSchemaId": "clylpwra10c86070008a91umx",
+          "value": "supernumerary",
+          "label": "Supernumerary",
+          "position": 52,
+          "options": []
+         }
+        ],
+        "position": 0
+       }
+      ],
+      "required": false,
+      "definition": {
+       "title": "Root Canal Filling",
+       "value": "root_canal_filling",
+       "color": "#6f8383"
+      }
+     },
+     {
+      "schemaNodeId": "clylpwra30cbb07005uaf8jwt",
+      "featureSchemaId": "clyoei37307hn07yh90dndxj7",
+      "tool": "polygon",
+      "name": "Implant",
+      "color": "#abdfe0",
+      "label": "implant",
+      "archived": false,
+      "classifications": [
+       {
+        "schemaNodeId": "clylpwra30cba0700eiu41ad4",
+        "featureSchemaId": "clylpwra10c8b0700b3rqgue9",
+        "type": "radio",
+        "name": "tooth_number",
+        "instructions": "Tooth Number",
+        "required": true,
+        "archived": false,
+        "options": [
+         {
+          "schemaNodeId": "clylpwra10c8d070006ps19qm",
+          "featureSchemaId": "clylpwra10c8c07006e3qbg8v",
+          "value": "11",
+          "label": "11",
+          "position": 0,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra10c8f07008eoj65up",
+          "featureSchemaId": "clylpwra10c8e07001bb7ch6d",
+          "value": "12",
+          "label": "12",
+          "position": 1,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra10c8h0700ad3bfipo",
+          "featureSchemaId": "clylpwra10c8g0700hpvn0mv1",
+          "value": "13",
+          "label": "13",
+          "position": 2,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra10c8j070014qxdcnz",
+          "featureSchemaId": "clylpwra10c8i0700b18mc2rm",
+          "value": "14",
+          "label": "14",
+          "position": 3,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra10c8l0700hayiegl2",
+          "featureSchemaId": "clylpwra10c8k07007stle5ye",
+          "value": "15",
+          "label": "15",
+          "position": 4,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra10c8n0700daaieqi3",
+          "featureSchemaId": "clylpwra10c8m0700hze1h44i",
+          "value": "16",
+          "label": "16",
+          "position": 5,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra10c8p0700bamo2ewu",
+          "featureSchemaId": "clylpwra10c8o0700d57c80bs",
+          "value": "17",
+          "label": "17",
+          "position": 6,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra10c8r07006e23edwt",
+          "featureSchemaId": "clylpwra10c8q0700f1bxfm9u",
+          "value": "18",
+          "label": "18",
+          "position": 7,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra10c8t07003xandwtr",
+          "featureSchemaId": "clylpwra10c8s0700bdh3509r",
+          "value": "21",
+          "label": "21",
+          "position": 8,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra10c8v07003697bplr",
+          "featureSchemaId": "clylpwra10c8u07009vdhf6ua",
+          "value": "22",
+          "label": "22",
+          "position": 9,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra10c8x07004s6j65mm",
+          "featureSchemaId": "clylpwra10c8w0700erl06u2p",
+          "value": "23",
+          "label": "23",
+          "position": 10,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra20c8z07007sq9hudt",
+          "featureSchemaId": "clylpwra20c8y0700h1c544nb",
+          "value": "24",
+          "label": "24",
+          "position": 11,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra20c910700c4vy20t0",
+          "featureSchemaId": "clylpwra20c900700g8cghduj",
+          "value": "25",
+          "label": "25",
+          "position": 12,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra20c9307006rjg8isd",
+          "featureSchemaId": "clylpwra20c920700d0ldh4w6",
+          "value": "26",
+          "label": "26",
+          "position": 13,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra20c950700gh0n8rn1",
+          "featureSchemaId": "clylpwra20c9407000yrmc57a",
+          "value": "27",
+          "label": "27",
+          "position": 14,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra20c970700at6y4iun",
+          "featureSchemaId": "clylpwra20c960700acdb5p4q",
+          "value": "28",
+          "label": "28",
+          "position": 15,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra20c9907006etn7u2p",
+          "featureSchemaId": "clylpwra20c980700akz77648",
+          "value": "31",
+          "label": "31",
+          "position": 16,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra20c9b0700brx36nyk",
+          "featureSchemaId": "clylpwra20c9a070055a06d79",
+          "value": "32",
+          "label": "32",
+          "position": 17,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra20c9d07000qho2wog",
+          "featureSchemaId": "clylpwra20c9c07000j0a4p0u",
+          "value": "33",
+          "label": "33",
+          "position": 18,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra20c9f0700cwvqdk68",
+          "featureSchemaId": "clylpwra20c9e07003lx28205",
+          "value": "34",
+          "label": "34",
+          "position": 19,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra20c9h070098yk7dpl",
+          "featureSchemaId": "clylpwra20c9g0700ac6l1us3",
+          "value": "35",
+          "label": "35",
+          "position": 20,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra20c9j07002gh6h8zi",
+          "featureSchemaId": "clylpwra20c9i070048p75uii",
+          "value": "36",
+          "label": "36",
+          "position": 21,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra20c9l0700b6f8a4ap",
+          "featureSchemaId": "clylpwra20c9k07004q22f79t",
+          "value": "37",
+          "label": "37",
+          "position": 22,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra20c9n07003qou0kcy",
+          "featureSchemaId": "clylpwra20c9m07001bu57j0k",
+          "value": "38",
+          "label": "38",
+          "position": 23,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra20c9p0700d200cuoy",
+          "featureSchemaId": "clylpwra20c9o070011i9htzo",
+          "value": "41",
+          "label": "41",
+          "position": 24,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra20c9r0700bh199v3j",
+          "featureSchemaId": "clylpwra20c9q070061wq7mrt",
+          "value": "42",
+          "label": "42",
+          "position": 25,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra20c9t07006k4bgs3z",
+          "featureSchemaId": "clylpwra20c9s0700504vdrsn",
+          "value": "43",
+          "label": "43",
+          "position": 26,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra20c9v07002zwza81l",
+          "featureSchemaId": "clylpwra20c9u0700fee633wl",
+          "value": "44",
+          "label": "44",
+          "position": 27,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra20c9x0700g2rcccft",
+          "featureSchemaId": "clylpwra20c9w07001lszgdck",
+          "value": "45",
+          "label": "45",
+          "position": 28,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra20c9z07005s3534gg",
+          "featureSchemaId": "clylpwra20c9y07004wg2esu8",
+          "value": "46",
+          "label": "46",
+          "position": 29,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra20ca10700c6ol19l0",
+          "featureSchemaId": "clylpwra20ca007005sz75l3v",
+          "value": "47",
+          "label": "47",
+          "position": 30,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra20ca307002cnbbmlv",
+          "featureSchemaId": "clylpwra20ca207007mrl2dja",
+          "value": "48",
+          "label": "48",
+          "position": 31,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra20ca50700cx1u9v9t",
+          "featureSchemaId": "clylpwra20ca40700dr0d1kj4",
+          "value": "51",
+          "label": "51",
+          "position": 32,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra20ca70700gw2e6nr1",
+          "featureSchemaId": "clylpwra20ca6070001qmbkii",
+          "value": "52",
+          "label": "52",
+          "position": 33,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra20ca90700949pbi1c",
+          "featureSchemaId": "clylpwra20ca807000klr67t5",
+          "value": "53",
+          "label": "53",
+          "position": 34,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra20cab07009br1b4m8",
+          "featureSchemaId": "clylpwra20caa0700b2j21n6j",
+          "value": "54",
+          "label": "54",
+          "position": 35,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra20cad07008g37eonq",
+          "featureSchemaId": "clylpwra20cac07004ncc9022",
+          "value": "55",
+          "label": "55",
+          "position": 36,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra20caf0700bex88d0o",
+          "featureSchemaId": "clylpwra20cae07002xhyh0ct",
+          "value": "61",
+          "label": "61",
+          "position": 37,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra20cah07000tp9eyzt",
+          "featureSchemaId": "clylpwra20cag0700h9qmeksm",
+          "value": "62",
+          "label": "62",
+          "position": 38,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra20caj07007rn862vl",
+          "featureSchemaId": "clylpwra20cai0700fx0n0wcz",
+          "value": "63",
+          "label": "63",
+          "position": 39,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra20cal07003om6dh88",
+          "featureSchemaId": "clylpwra20cak07006bwaaklz",
+          "value": "64",
+          "label": "64",
+          "position": 40,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra20can07002zwf2ktp",
+          "featureSchemaId": "clylpwra20cam07002uvmfxw1",
+          "value": "65",
+          "label": "65",
+          "position": 41,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra20cap07009dr2ask5",
+          "featureSchemaId": "clylpwra20cao070028yqdn10",
+          "value": "71",
+          "label": "71",
+          "position": 42,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra20car0700avuy067r",
+          "featureSchemaId": "clylpwra20caq0700hrs8815z",
+          "value": "72",
+          "label": "72",
+          "position": 43,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra20cat0700dk2w4tx6",
+          "featureSchemaId": "clylpwra20cas0700dgwy0r2v",
+          "value": "73",
+          "label": "73",
+          "position": 44,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra20cav07004kni3ykw",
+          "featureSchemaId": "clylpwra20cau0700f2n3aww6",
+          "value": "74",
+          "label": "74",
+          "position": 45,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra20cax07007ezp6vkb",
+          "featureSchemaId": "clylpwra20caw0700bchqfnco",
+          "value": "75",
+          "label": "75",
+          "position": 46,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra20caz0700en8s4zqr",
+          "featureSchemaId": "clylpwra20cay0700cip59v81",
+          "value": "81",
+          "label": "81",
+          "position": 47,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra20cb10700evog4gzm",
+          "featureSchemaId": "clylpwra20cb00700ffm6c4xb",
+          "value": "82",
+          "label": "82",
+          "position": 48,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra20cb3070038ys0rxp",
+          "featureSchemaId": "clylpwra20cb207007i892g64",
+          "value": "83",
+          "label": "83",
+          "position": 49,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra20cb507003o0v9nsi",
+          "featureSchemaId": "clylpwra20cb40700hkjz2z07",
+          "value": "84",
+          "label": "84",
+          "position": 50,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra30cb707005egg0049",
+          "featureSchemaId": "clylpwra30cb60700akheh6q2",
+          "value": "85",
+          "label": "85",
+          "position": 51,
+          "options": []
+         },
+         {
+          "schemaNodeId": "clylpwra30cb90700di7agi7q",
+          "featureSchemaId": "clylpwra30cb8070027tk9xsc",
+          "value": "supernumerary",
+          "label": "Supernumerary",
+          "position": 52,
+          "options": []
+         }
+        ],
+        "position": 0
+       }
+      ],
+      "required": false,
+      "definition": {
+       "title": "Implant",
+       "value": "implant",
+       "color": "#abdfe0"
+      }
+     },
+     {
+      "schemaNodeId": "cm3rh8huq01kz07v0dj5y3bdw",
+      "featureSchemaId": "cm3rh8hun01hy07v065yffghn",
+      "tool": "polygon",
+      "name": "Abutment",
+      "color": "#004D43",
+      "label": "abutment",
+      "archived": false,
+      "classifications": [
+       {
+        "schemaNodeId": "cm3rh8huq01ky07v0e8zw570k",
+        "featureSchemaId": "cm3rh8huo01hz07v0c4k85td8",
+        "type": "radio",
+        "name": "tooth_number",
+        "instructions": "Tooth Number",
+        "required": true,
+        "archived": false,
+        "options": [
+         {
+          "schemaNodeId": "cm3rh8huo01i107v059nq7hc1",
+          "featureSchemaId": "cm3rh8huo01i007v03uxhg2b4",
+          "value": "11",
+          "label": "11",
+          "position": 0,
+          "options": []
+         },
+         {
+          "schemaNodeId": "cm3rh8huo01i307v08vzk3mgs",
+          "featureSchemaId": "cm3rh8huo01i207v03rqzcimm",
+          "value": "12",
+          "label": "12",
+          "position": 1,
+          "options": []
+         },
+         {
+          "schemaNodeId": "cm3rh8huo01i507v05v6wdg5u",
+          "featureSchemaId": "cm3rh8huo01i407v09nkg6vuv",
+          "value": "13",
+          "label": "13",
+          "position": 2,
+          "options": []
+         },
+         {
+          "schemaNodeId": "cm3rh8huo01i707v0bya0d18n",
+          "featureSchemaId": "cm3rh8huo01i607v059i16b9k",
+          "value": "14",
+          "label": "14",
+          "position": 3,
+          "options": []
+         },
+         {
+          "schemaNodeId": "cm3rh8huo01i907v0fjx76i7f",
+          "featureSchemaId": "cm3rh8huo01i807v0ei170x7u",
+          "value": "15",
+          "label": "15",
+          "position": 4,
+          "options": []
+         },
+         {
+          "schemaNodeId": "cm3rh8huo01ib07v09jde1d5l",
+          "featureSchemaId": "cm3rh8huo01ia07v0ahgu28li",
+          "value": "16",
+          "label": "16",
+          "position": 5,
+          "options": []
+         },
+         {
+          "schemaNodeId": "cm3rh8huo01id07v0ffg2cpqo",
+          "featureSchemaId": "cm3rh8huo01ic07v050wz3oqa",
+          "value": "17",
+          "label": "17",
+          "position": 6,
+          "options": []
+         },
+         {
+          "schemaNodeId": "cm3rh8huo01if07v0a7w3dqaa",
+          "featureSchemaId": "cm3rh8huo01ie07v0bmpk1iee",
+          "value": "18",
+          "label": "18",
+          "position": 7,
+          "options": []
+         },
+         {
+          "schemaNodeId": "cm3rh8huo01ih07v092dah4wp",
+          "featureSchemaId": "cm3rh8huo01ig07v0fiu2g6lo",
+          "value": "21",
+          "label": "21",
+          "position": 8,
+          "options": []
+         },
+         {
+          "schemaNodeId": "cm3rh8huo01ij07v0bk7z8u3v",
+          "featureSchemaId": "cm3rh8huo01ii07v056g42w1g",
+          "value": "22",
+          "label": "22",
+          "position": 9,
+          "options": []
+         },
+         {
+          "schemaNodeId": "cm3rh8huo01il07v0bwgqfjcr",
+          "featureSchemaId": "cm3rh8huo01ik07v0gpnc78iw",
+          "value": "23",
+          "label": "23",
+          "position": 10,
+          "options": []
+         },
+         {
+          "schemaNodeId": "cm3rh8huo01in07v018b99p1u",
+          "featureSchemaId": "cm3rh8huo01im07v0a4qpfc0m",
+          "value": "24",
+          "label": "24",
+          "position": 11,
+          "options": []
+         },
+         {
+          "schemaNodeId": "cm3rh8huo01ip07v0ehg4hf36",
+          "featureSchemaId": "cm3rh8huo01io07v0b8im94yb",
+          "value": "25",
+          "label": "25",
+          "position": 12,
+          "options": []
+         },
+         {
+          "schemaNodeId": "cm3rh8huo01ir07v0f5evd0te",
+          "featureSchemaId": "cm3rh8huo01iq07v05zcxb2bi",
+          "value": "26",
+          "label": "26",
+          "position": 13,
+          "options": []
+         },
+         {
+          "schemaNodeId": "cm3rh8huo01it07v0691f9zr6",
+          "featureSchemaId": "cm3rh8huo01is07v0c1g173jd",
+          "value": "27",
+          "label": "27",
+          "position": 14,
+          "options": []
+         },
+         {
+          "schemaNodeId": "cm3rh8hup01iv07v08el25q0x",
+          "featureSchemaId": "cm3rh8hup01iu07v0dtf82qqo",
+          "value": "28",
+          "label": "28",
+          "position": 15,
+          "options": []
+         },
+         {
+          "schemaNodeId": "cm3rh8hup01ix07v094us1a1b",
+          "featureSchemaId": "cm3rh8hup01iw07v027z3bm28",
+          "value": "31",
+          "label": "31",
+          "position": 16,
+          "options": []
+         },
+         {
+          "schemaNodeId": "cm3rh8hup01iz07v09jgmcezm",
+          "featureSchemaId": "cm3rh8hup01iy07v06e2u2t6c",
+          "value": "32",
+          "label": "32",
+          "position": 17,
+          "options": []
+         },
+         {
+          "schemaNodeId": "cm3rh8hup01j107v0gp3f5ejx",
+          "featureSchemaId": "cm3rh8hup01j007v05lon9pg9",
+          "value": "33",
+          "label": "33",
+          "position": 18,
+          "options": []
+         },
+         {
+          "schemaNodeId": "cm3rh8hup01j307v0eav05obv",
+          "featureSchemaId": "cm3rh8hup01j207v0d7kcevl5",
+          "value": "34",
+          "label": "34",
+          "position": 19,
+          "options": []
+         },
+         {
+          "schemaNodeId": "cm3rh8hup01j507v0342f7xtr",
+          "featureSchemaId": "cm3rh8hup01j407v02xo2417h",
+          "value": "35",
+          "label": "35",
+          "position": 20,
+          "options": []
+         },
+         {
+          "schemaNodeId": "cm3rh8hup01j707v0ceu6beas",
+          "featureSchemaId": "cm3rh8hup01j607v0hn66bo6q",
+          "value": "36",
+          "label": "36",
+          "position": 21,
+          "options": []
+         },
+         {
+          "schemaNodeId": "cm3rh8hup01j907v0asnmasql",
+          "featureSchemaId": "cm3rh8hup01j807v0d00tcyta",
+          "value": "37",
+          "label": "37",
+          "position": 22,
+          "options": []
+         },
+         {
+          "schemaNodeId": "cm3rh8hup01jb07v0e3306bra",
+          "featureSchemaId": "cm3rh8hup01ja07v0d7zi6x6v",
+          "value": "38",
+          "label": "38",
+          "position": 23,
+          "options": []
+         },
+         {
+          "schemaNodeId": "cm3rh8hup01jd07v0fl8z502d",
+          "featureSchemaId": "cm3rh8hup01jc07v074um8qk0",
+          "value": "41",
+          "label": "41",
+          "position": 24,
+          "options": []
+         },
+         {
+          "schemaNodeId": "cm3rh8hup01jf07v0avksbsw4",
+          "featureSchemaId": "cm3rh8hup01je07v0d2vqgf3f",
+          "value": "42",
+          "label": "42",
+          "position": 25,
+          "options": []
+         },
+         {
+          "schemaNodeId": "cm3rh8hup01jh07v069y67nbd",
+          "featureSchemaId": "cm3rh8hup01jg07v0gsoifh6z",
+          "value": "43",
+          "label": "43",
+          "position": 26,
+          "options": []
+         },
+         {
+          "schemaNodeId": "cm3rh8hup01jj07v00phah0pf",
+          "featureSchemaId": "cm3rh8hup01ji07v075zi7g5x",
+          "value": "44",
+          "label": "44",
+          "position": 27,
+          "options": []
+         },
+         {
+          "schemaNodeId": "cm3rh8hup01jl07v0fzkj6ux7",
+          "featureSchemaId": "cm3rh8hup01jk07v0fp5950rs",
+          "value": "45",
+          "label": "45",
+          "position": 28,
+          "options": []
+         },
+         {
+          "schemaNodeId": "cm3rh8hup01jn07v0ele47e99",
+          "featureSchemaId": "cm3rh8hup01jm07v03bpc11ss",
+          "value": "46",
+          "label": "46",
+          "position": 29,
+          "options": []
+         },
+         {
+          "schemaNodeId": "cm3rh8hup01jp07v0hn2h2ogr",
+          "featureSchemaId": "cm3rh8hup01jo07v08q1a2jf7",
+          "value": "47",
+          "label": "47",
+          "position": 30,
+          "options": []
+         },
+         {
+          "schemaNodeId": "cm3rh8hup01jr07v04hfv20lg",
+          "featureSchemaId": "cm3rh8hup01jq07v05yaq4u46",
+          "value": "48",
+          "label": "48",
+          "position": 31,
+          "options": []
+         },
+         {
+          "schemaNodeId": "cm3rh8hup01jt07v03hmg6i25",
+          "featureSchemaId": "cm3rh8hup01js07v0dhpo4l3o",
+          "value": "51",
+          "label": "51",
+          "position": 32,
+          "options": []
+         },
+         {
+          "schemaNodeId": "cm3rh8hup01jv07v079y00hel",
+          "featureSchemaId": "cm3rh8hup01ju07v0frsme1gf",
+          "value": "52",
+          "label": "52",
+          "position": 33,
+          "options": []
+         },
+         {
+          "schemaNodeId": "cm3rh8hup01jx07v088xm2gx4",
+          "featureSchemaId": "cm3rh8hup01jw07v093k09w03",
+          "value": "53",
+          "label": "53",
+          "position": 34,
+          "options": []
+         },
+         {
+          "schemaNodeId": "cm3rh8hup01jz07v05dygg8c3",
+          "featureSchemaId": "cm3rh8hup01jy07v00j6l55wn",
+          "value": "54",
+          "label": "54",
+          "position": 35,
+          "options": []
+         },
+         {
+          "schemaNodeId": "cm3rh8hup01k107v0gjp0bksq",
+          "featureSchemaId": "cm3rh8hup01k007v0f3ydcknv",
+          "value": "55",
+          "label": "55",
+          "position": 36,
+          "options": []
+         },
+         {
+          "schemaNodeId": "cm3rh8hup01k307v0amag7nja",
+          "featureSchemaId": "cm3rh8hup01k207v033ahaucc",
+          "value": "61",
+          "label": "61",
+          "position": 37,
+          "options": []
+         },
+         {
+          "schemaNodeId": "cm3rh8hup01k507v0havfehkp",
+          "featureSchemaId": "cm3rh8hup01k407v01lmd81yu",
+          "value": "62",
+          "label": "62",
+          "position": 38,
+          "options": []
+         },
+         {
+          "schemaNodeId": "cm3rh8hup01k707v0chdr691f",
+          "featureSchemaId": "cm3rh8hup01k607v072zq0xmz",
+          "value": "63",
+          "label": "63",
+          "position": 39,
+          "options": []
+         },
+         {
+          "schemaNodeId": "cm3rh8hup01k907v09ng1aohi",
+          "featureSchemaId": "cm3rh8hup01k807v06w7z2w6e",
+          "value": "64",
+          "label": "64",
+          "position": 40,
+          "options": []
+         },
+         {
+          "schemaNodeId": "cm3rh8hup01kb07v04koxd47o",
+          "featureSchemaId": "cm3rh8hup01ka07v0hma4etd9",
+          "value": "65",
+          "label": "65",
+          "position": 41,
+          "options": []
+         },
+         {
+          "schemaNodeId": "cm3rh8hup01kd07v08mv45yvr",
+          "featureSchemaId": "cm3rh8hup01kc07v0df66bx07",
+          "value": "71",
+          "label": "71",
+          "position": 42,
+          "options": []
+         },
+         {
+          "schemaNodeId": "cm3rh8huq01kf07v0a3xs1nzp",
+          "featureSchemaId": "cm3rh8hup01ke07v096mle9yf",
+          "value": "72",
+          "label": "72",
+          "position": 43,
+          "options": []
+         },
+         {
+          "schemaNodeId": "cm3rh8huq01kh07v07vrmasat",
+          "featureSchemaId": "cm3rh8huq01kg07v05wynb1ui",
+          "value": "73",
+          "label": "73",
+          "position": 44,
+          "options": []
+         },
+         {
+          "schemaNodeId": "cm3rh8huq01kj07v0gu7l2u2s",
+          "featureSchemaId": "cm3rh8huq01ki07v0a2o5gvds",
+          "value": "74",
+          "label": "74",
+          "position": 45,
+          "options": []
+         },
+         {
+          "schemaNodeId": "cm3rh8huq01kl07v0e2i8b3aq",
+          "featureSchemaId": "cm3rh8huq01kk07v09q6p7v30",
+          "value": "75",
+          "label": "75",
+          "position": 46,
+          "options": []
+         },
+         {
+          "schemaNodeId": "cm3rh8huq01kn07v07ji88eue",
+          "featureSchemaId": "cm3rh8huq01km07v045hm6tva",
+          "value": "81",
+          "label": "81",
+          "position": 47,
+          "options": []
+         },
+         {
+          "schemaNodeId": "cm3rh8huq01kp07v00jtbhsyo",
+          "featureSchemaId": "cm3rh8huq01ko07v06cm07lyd",
+          "value": "82",
+          "label": "82",
+          "position": 48,
+          "options": []
+         },
+         {
+          "schemaNodeId": "cm3rh8huq01kr07v093twab2i",
+          "featureSchemaId": "cm3rh8huq01kq07v0cqkye6k9",
+          "value": "83",
+          "label": "83",
+          "position": 49,
+          "options": []
+         },
+         {
+          "schemaNodeId": "cm3rh8huq01kt07v0dl98hbad",
+          "featureSchemaId": "cm3rh8huq01ks07v0atuz0ujo",
+          "value": "84",
+          "label": "84",
+          "position": 50,
+          "options": []
+         },
+         {
+          "schemaNodeId": "cm3rh8huq01kv07v0gh4hf42r",
+          "featureSchemaId": "cm3rh8huq01ku07v0fdvn1xmn",
+          "value": "85",
+          "label": "85",
+          "position": 51,
+          "options": []
+         },
+         {
+          "schemaNodeId": "cm3rh8huq01kx07v0coev3gfx",
+          "featureSchemaId": "cm3rh8huq01kw07v0buoxgnag",
+          "value": "supernumerary",
+          "label": "Supernumerary",
+          "position": 52,
+          "options": []
+         }
+        ],
+        "position": 0
+       }
+      ],
+      "required": false,
+      "definition": {
+       "title": "Abutment",
+       "value": "abutment",
+       "color": "#004D43"
+      }
+     },
+     {
+      "schemaNodeId": "cm17x5q2j002p070sgg88ct4j",
+      "featureSchemaId": "cm17x5q2j002o070s7n5xb2i8",
+      "tool": "polygon",
+      "name": "Mandibular Canal",
+      "color": "#c90404",
+      "label": "mandibular_canal",
+      "archived": false,
+      "classifications": [],
+      "required": false,
+      "definition": {
+       "title": "Mandibular Canal",
+       "value": "mandibular_canal",
+       "color": "#c90404"
+      }
+     },
+     {
+      "schemaNodeId": "cm17x5q2k002r070sbahe2te5",
+      "featureSchemaId": "cm17x5q2k002q070sc8au9gfk",
+      "tool": "polygon",
+      "name": "Maxillary Sinus",
+      "color": "#4dff26",
+      "label": "maxillary_sinus",
+      "archived": false,
+      "classifications": [],
+      "required": false,
+      "definition": {
+       "title": "Maxillary Sinus",
+       "value": "maxillary_sinus",
+       "color": "#4dff26"
+      }
+     },
+     {
+      "schemaNodeId": "cm17x5q2k002t070s358u9une",
+      "featureSchemaId": "cm17x5q2k002s070s1pr61qjr",
+      "tool": "polygon",
+      "name": "Mandible",
+      "color": "#ffff00",
+      "label": "mandible",
+      "archived": false,
+      "classifications": [],
+      "required": false,
+      "definition": {
+       "title": "Mandible",
+       "value": "mandible",
+       "color": "#ffff00"
+      }
+     },
+     {
+      "schemaNodeId": "cm17x5q2k002v070s1x034pyc",
+      "featureSchemaId": "cm17x5q2k002u070sbq1c0e76",
+      "tool": "polygon",
+      "name": "Maxilla",
+      "color": "#e3f355",
+      "label": "maxilla",
+      "archived": false,
+      "classifications": [],
+      "required": false,
+      "definition": {
+       "title": "Maxilla",
+       "value": "maxilla",
+       "color": "#e3f355"
+      }
+     }
+    ],
+    "relationships": [],
+    "classifications": [
+     {
+      "schemaNodeId": "clvdwuhfa07xl06z7cperf3s2",
+      "featureSchemaId": "clvdwuhfa07xe06z7cuj75sb6",
+      "type": "checklist",
+      "name": "the_x_ray",
+      "instructions": "The X-ray",
+      "uiMode": "searchable",
+      "scope": "global",
+      "required": false,
+      "archived": false,
+      "options": [
+       {
+        "schemaNodeId": "clvdwuhfa07xg06z7hmxd6fmp",
+        "featureSchemaId": "clvdwuhfa07xf06z7d3bx3cp1",
+        "value": "non_diagnostic",
+        "label": "Non Diagnostic",
+        "position": 0,
+        "options": []
+       },
+       {
+        "schemaNodeId": "clvdwuhfa07xi06z7dmy8d0gw",
+        "featureSchemaId": "clvdwuhfa07xh06z714ibd571",
+        "value": "rotated",
+        "label": "Rotated",
+        "position": 1,
+        "options": []
+       },
+       {
+        "schemaNodeId": "clvdwuhfa07xk06z73udacye8",
+        "featureSchemaId": "clvdwuhfa07xj06z7d4tbdz3t",
+        "value": "no_findings",
+        "label": "No Findings",
+        "position": 2,
+        "options": []
+       },
+       {
+        "schemaNodeId": "cm3934ml80hu507xt8m02fsyq",
+        "featureSchemaId": "cm3934ml80hu407xthzvb6t4f",
+        "value": "findings_incorrect_classification",
+        "label": "Findings (Incorrect Classification)",
+        "position": 3,
+        "options": []
+       }
+      ]
+     }
+    ],
+    "realTime": false
+   }

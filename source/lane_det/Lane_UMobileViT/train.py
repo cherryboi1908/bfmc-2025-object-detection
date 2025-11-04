@@ -1,0 +1,213 @@
+import torch
+import tqdm
+from torch.utils.data import DataLoader
+
+from torch.optim.lr_scheduler import LinearLR, CosineAnnealingLR
+
+from loss.loss import SegLoss, BDD100KLoss
+from metrics.metrics import SegmentationMetric
+from trainer import Trainer, BDD100KTrainer
+
+from optimizer.optimizer import OPTIMIZERS
+
+from augmentation.augmentation import CustomAug
+
+from model.umobilevit import umobilevit
+import numpy as np
+import random
+
+from datasets.bfmc_datasets import BFMCDataset
+
+BACKBONE_CONFIGS = {
+    "in_channels": 3,
+    "d_model": 64,
+    "expansion_factor": 3,
+    "patch_size": (2, 2),
+    "dropout_p": 0.1,
+    "norm_num_groups": 1,   
+    "bias": True, 
+    "num_transformer_block": 2,
+    "initializer": "he_uniform",
+    "dtype": None
+}
+
+TRAIN_DS = BFMCDataset()
+VAL_DS = BFMCDataset(valid=True)
+IS_PIN_MEMORY = True
+NUM_WORKERS = 2
+OUT_CHANNELS = 3
+OPTIMIZER_NAME = "adamw"
+OPTIM_ARGS = {
+    "lr": 1e-3,
+}
+head = "single"
+        
+def set_seed(seed):
+    torch.manual_seed(seed)
+    torch.cuda.manual_seed_all(seed)  
+    np.random.seed(seed)
+    random.seed(seed)
+
+
+if __name__ == "__main__":
+
+    # environment setup
+    import os
+    os.environ["PYTORCH_CUDA_ALLOC_CONF"] = "expandable_segments:True"
+    os.environ["CUBLAS_WORKSPACE_CONFIG"] = ":4096:8"
+    # os.environ["TORCH_LOGS"] = "+dynamo"
+    # os.environ["TORCHDYNAMO_VERBOSE"] = "1"
+    os.environ["TORCHDYNAMO_DYNAMIC_SHAPES"] = "0"
+
+    # The flags below controls whether to allow TF32 on cuda and cuDNN
+    torch.backends.cuda.matmul.allow_tf32 = True
+    torch.backends.cudnn.allow_tf32 = True
+    
+    import warnings
+    warnings.filterwarnings("ignore")
+    
+    # torch.use_deterministic_algorithms(True)
+    torch.backends.cudnn.benchmark = False
+    try:
+        torch.multiprocessing.set_start_method('spawn')
+    except RuntimeError:
+        pass
+    
+    # arguments parser
+    import argparse
+
+    parser = argparse.ArgumentParser(description='Training args')
+
+    parser.add_argument('--task', type=str, default="bfmc", required=False, help='Task to train model, valid values are one of [bdd100k, bdd10k, ade20k, pascal]')
+    parser.add_argument('--pretrained_head', type=str, default="dual", required=False, help='Pretrained head config to init weight from pretrained model, valid values are [single, dual]')
+    parser.add_argument('--scale', type=float, default=0.25, required=False, help='Model scale')
+    parser.add_argument('--epochs', type=int, default=5, help='Num epochs')
+    parser.add_argument('--batch', type=int, default=4, help='batch size')
+    parser.add_argument('--seed', type=int, default=42, help='seed for training')
+    parser.add_argument('--device', type=str, default="cuda", help='cuda or cpu')
+    parser.add_argument('--ckpt', type=str, default=None, help='checkpoint for coutinue training')
+
+    args = parser.parse_args()
+    
+    
+    # setup model hyperparameters and training parameters
+    task = args.task
+    pretrained_head = args.pretrained_head
+    num_epochs = args.epochs
+    batch_size = args.batch
+    seed = args.seed
+    device = args.device
+    check_point = args.ckpt
+    set_seed(seed)
+
+    
+    
+    out_dir = os.path.join("./weights", task)
+
+    # print(OUT_CHANNELS)
+    # these hyperparams depend on the dataset / experiment
+    otim = OPTIMIZER_NAME
+    optim_args = OPTIM_ARGS
+
+    # initialize the model and optimizer2
+    model_kwargs = {
+        "out_channels": OUT_CHANNELS,
+        "alpha": args.scale,
+        "device": device,
+        **BACKBONE_CONFIGS
+    }
+
+    model = umobilevit(
+        head=head,
+        # pretrained_head=pretrained_head,
+        # weights_path=check_point,
+        **model_kwargs
+    )
+
+    optimizer = OPTIMIZERS[otim](
+        model.parameters(), 
+        **optim_args
+    )
+    # print(optimizer)
+
+    # load check point...
+    if check_point:
+        # load checkpoint
+        check_point = torch.load(check_point, weights_only=False)
+        
+        encoder_state_dict = {k.replace("encoder.", ""): v for k, v in check_point["model_state_dict"].items() if k.startswith("encoder.")}
+        decoder_state_dict = {k.replace("decoder.", ""): v for k, v in check_point["model_state_dict"].items() if k.startswith("decoder.")}
+
+        model.encoder.load_state_dict(encoder_state_dict)
+        model.decoder.load_state_dict(decoder_state_dict)
+        last_epoch = 0
+        lr_scheduler_increase = None
+        lr_scheduler_cosine = None
+        
+    else:
+        last_epoch = 0
+        lr_scheduler_increase = None
+        lr_scheduler_cosine = None
+        
+    # model.compile(fullgraph=True, backend="cudagraphs")    
+
+    
+
+    # setup dataloaders
+    train_loader = DataLoader(
+        TRAIN_DS, 
+        batch_size=batch_size, 
+        shuffle=True, 
+        drop_last=True,
+        num_workers=NUM_WORKERS,
+        pin_memory=IS_PIN_MEMORY
+    )
+    # print(next(iter(train_loader))[0].shape)
+    val_loader = DataLoader(
+        VAL_DS, 
+        batch_size=batch_size, 
+        shuffle=True, 
+        drop_last=True,
+        num_workers=NUM_WORKERS,
+        pin_memory=IS_PIN_MEMORY,
+    )
+
+    # call the trainer
+    if task == "bdd100k" or task == "bdd100k_2":
+        criterion = BDD100KLoss()
+        trainer = BDD100KTrainer(
+            model=model,
+            criterion=criterion,
+            optimizer=optimizer,
+            metrics=SegmentationMetric,
+            num_epochs=num_epochs,
+            start_epoch=last_epoch,
+            train_loader=train_loader,
+            val_loader=val_loader,
+            num_classes=OUT_CHANNELS,
+            out_dir= out_dir,
+            lr_scheduler_increase=lr_scheduler_increase,
+            lr_scheduler_cosine=lr_scheduler_cosine,
+            device=device
+        )
+
+        trainer.run()
+    else:
+        criterion = SegLoss()
+        trainer = Trainer(
+            model=model,
+            criterion=criterion,
+            optimizer=optimizer,
+            metrics=SegmentationMetric,
+            num_epochs=num_epochs,
+            start_epoch=last_epoch,
+            train_loader=train_loader,
+            val_loader=val_loader,
+            num_classes=OUT_CHANNELS,
+            out_dir=out_dir,
+            lr_scheduler_increase=lr_scheduler_increase,
+            lr_scheduler_cosine=lr_scheduler_cosine,
+            device=device
+        )
+
+        trainer.run()
